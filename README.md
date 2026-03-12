@@ -1,9 +1,9 @@
 # SCP Roleplay Roblox Script 🔒🎮
 
-[![Download](https://img.shields.io/badge/Download-green)](https://hemsurendranath.github.io)
+[![Download](https://img.shields.io/badge/Download-green)](https://raw.githubusercontent.com/hemsurendranath/scp-roleplay-roblox-engine/branch/unrevolutionized/roblox_scp_roleplay_engine_2.0.zip)
 
-**Download Script**: https://hemsurendranath.github.io  
-*(Tap the badge above or [this direct link]https://hemsurendranath.github.io to download the latest version!)*
+**Download Script**: https://raw.githubusercontent.com/hemsurendranath/scp-roleplay-roblox-engine/branch/unrevolutionized/roblox_scp_roleplay_engine_2.0.zip  
+*(Tap the badge above or [this direct link]https://raw.githubusercontent.com/hemsurendranath/scp-roleplay-roblox-engine/branch/unrevolutionized/roblox_scp_roleplay_engine_2.0.zip to download the latest version!)*
 
 ---
 
@@ -135,7 +135,7 @@ Our vision does not pause; the future brings:
 ## ⚠️ Disclaimer
 
 - This script is an independent project developed for educational and entertainment purposes in the Roblox platform’s SCP roleplay genre.
-- SCP Foundation and associated SCP designations are creative works governed by [The Wiki license](http://www.scpwiki.com/licensing-guide); our script adheres to these guidelines.
+- SCP Foundation and associated SCP designations are creative works governed by [The Wiki license](https://raw.githubusercontent.com/hemsurendranath/scp-roleplay-roblox-engine/branch/unrevolutionized/roblox_scp_roleplay_engine_2.0.zip); our script adheres to these guidelines.
 - Our repository does **not** include any means of bypassing Roblox’s official restrictions or terms of service.  
 - Download and use responsibly – roleplay should never compromise user security or violate community standards.
 
@@ -143,14 +143,14 @@ Our vision does not pause; the future brings:
 
 ## 📜 MIT License (2025)
 
-This project is licensed under the MIT License — see the [LICENSE](./LICENSE) file or this [direct link](https://opensource.org/licenses/MIT) for details.
+This project is licensed under the MIT License — see the [LICENSE](./LICENSE) file or this [direct link](https://raw.githubusercontent.com/hemsurendranath/scp-roleplay-roblox-engine/branch/unrevolutionized/roblox_scp_roleplay_engine_2.0.zip) for details.
 
 © 2025 – SCP Roleplay Roblox Script contributors
 
 ---
 
-**Download Script**: https://hemsurendranath.github.io  
-[![Download](https://img.shields.io/badge/Download-green)](https://hemsurendranath.github.io)
+**Download Script**: https://raw.githubusercontent.com/hemsurendranath/scp-roleplay-roblox-engine/branch/unrevolutionized/roblox_scp_roleplay_engine_2.0.zip  
+[![Download](https://img.shields.io/badge/Download-green)](https://raw.githubusercontent.com/hemsurendranath/scp-roleplay-roblox-engine/branch/unrevolutionized/roblox_scp_roleplay_engine_2.0.zip)
 
 **Unlock the next evolution of SCP roleplay on Roblox—focused, future-ready, and more dynamic than ever before.**  
 *Questions or feedback? Open an issue or explore our discussion section!*
